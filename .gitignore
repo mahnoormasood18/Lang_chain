@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# ChromaDB persistent storage
+chroma_db/
+
+# Raw source documents
+data/raw/hies_2024_25_social_report.pdf
+
+# Test and temporary files
+.pytest_cache/
+*.log
+
+# IDE settings
+.vscode/

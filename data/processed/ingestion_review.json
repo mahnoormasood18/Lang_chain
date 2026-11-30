@@ -1,0 +1,3661 @@
+[
+    {
+        "page": 5,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 5,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 7,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 7,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 9,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 9,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 11,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Very sparse extracted table",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 11,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 13,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 13,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 14,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 14,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 15,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 15,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 16,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 16,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 17,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 17,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 18,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 18,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 19,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 19,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 20,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 21,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 22,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 23,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 24,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 25,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 26,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 27,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 27,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 28,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 28,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 29,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 29,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 30,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 30,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 31,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 31,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 32,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 32,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 34,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 34,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 35,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 36,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 36,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 37,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 38,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 39,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 40,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 40,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 41,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 42,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 42,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 43,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 43,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 44,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 44,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 45,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 45,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 46,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 46,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 47,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 47,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 48,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 48,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 49,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 49,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 52,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 53,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 54,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 55,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 56,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 57,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 58,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 59,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 60,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 61,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 61,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 62,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 63,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 63,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 64,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 64,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 65,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 67,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 67,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 68,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 68,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 69,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 69,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 69,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 69,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 69,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 70,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 70,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 71,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 71,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 72,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 72,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 73,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 73,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 73,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 74,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 75,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 75,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 76,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 76,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 77,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 78,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 78,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 79,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 79,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 80,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 6,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 7,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 8,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 9,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 81,
+        "table_index": 10,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 82,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 82,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 83,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 83,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 84,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 85,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 85,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 86,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 86,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 87,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 87,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 88,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 88,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 89,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 89,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 90,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 90,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 91,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 92,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 93,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 95,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 96,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 97,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 98,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 99,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 100,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 101,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 102,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 103,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 104,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 105,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 106,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 107,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 108,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 109,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 111,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 112,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 113,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 114,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 115,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 115,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 115,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 117,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 117,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 118,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 118,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 119,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 120,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 121,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 122,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 122,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 123,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 123,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 124,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 124,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 6,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 125,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 126,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 126,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 127,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 127,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 128,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 128,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 6,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 129,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 6,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "table_index": 8,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 130,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "table_index": 6,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 131,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 132,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 132,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 133,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 134,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 135,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 136,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 137,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 138,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 139,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 140,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 141,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 142,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 143,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 144,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 145,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 146,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 147,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 148,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 149,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 150,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 151,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 156,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 157,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 158,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 159,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 160,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 161,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 162,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 163,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 164,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 165,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 166,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 167,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 168,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 169,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 170,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 171,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 172,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 173,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 174,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 175,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 176,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 177,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 178,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 179,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 180,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 181,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 182,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 185,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 186,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 187,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 188,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 189,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 190,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 191,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 192,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 193,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 195,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Very sparse extracted table",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 198,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 198,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 199,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 199,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 200,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 200,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 201,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 201,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 202,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 202,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 203,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 203,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 204,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 204,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 205,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 205,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 206,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 206,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 207,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 207,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 208,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 208,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 209,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 209,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 210,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 210,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 211,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 211,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 212,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 212,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 213,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 213,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 214,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 214,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 215,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 215,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 216,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 216,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 217,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 217,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 218,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 218,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 219,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 219,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 220,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 220,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 221,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 221,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 222,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 222,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 223,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 224,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 225,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 226,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 227,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 228,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 229,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 230,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 231,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 232,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 233,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 234,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 235,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 236,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 237,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 238,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 239,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 240,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 241,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 242,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 244,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 244,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 6,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 7,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 245,
+        "table_index": 8,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 246,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 246,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 246,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 246,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 246,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 6,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 247,
+        "table_index": 8,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 248,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 248,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 249,
+        "table_index": 6,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 6,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 250,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 2,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 3,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 4,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 5,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 6,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Fewer than two columns",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 251,
+        "table_index": 7,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 252,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 252,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 253,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 253,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 253,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 253,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 253,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 253,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 254,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 254,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 4,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "table_index": 5,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 255,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 256,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 256,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 257,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 257,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 258,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 259,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 260,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 261,
+        "table_index": 3,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 262,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 262,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 263,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 264,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 265,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 266,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 267,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 268,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 269,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 270,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 271,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 272,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 273,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 274,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 276,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 279,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 279,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 280,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 280,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 281,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 281,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 282,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 283,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 283,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 284,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 285,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 285,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 286,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 287,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 287,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 288,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 288,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 289,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 290,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 290,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 291,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 292,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 292,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 293,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 293,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 294,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 294,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 295,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 295,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 296,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 296,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 297,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 297,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 297,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 298,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 298,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 299,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 299,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 300,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 300,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 301,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 301,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 302,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 303,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 304,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 305,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 306,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 307,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 308,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 309,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 310,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 311,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 312,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 313,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 314,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 315,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 316,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 317,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Very sparse extracted table",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 319,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 319,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 320,
+        "table_index": 1,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 321,
+        "table_index": 2,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 322,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 322,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 323,
+        "table_index": 0,
+        "reason": [
+            "Empty extraction"
+        ]
+    },
+    {
+        "page": 323,
+        "reason": [
+            "Tables detected but no usable table extracted"
+        ]
+    },
+    {
+        "page": 325,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Very sparse extracted table",
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 343,
+        "table_index": 1,
+        "table_title": "Unknown",
+        "reason": [
+            "Header row could not be identified"
+        ]
+    },
+    {
+        "page": 345,
+        "table_index": 0,
+        "table_title": "Unknown",
+        "reason": [
+            "Fewer than two nonempty rows",
+            "Very sparse extracted table",
+            "Header row could not be identified"
+        ]
+    }
+]
